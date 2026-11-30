@@ -4,7 +4,7 @@
 ### Hi there 👋
 My name is Michael Kaufmann - but most people call me Mike.
 
-- :hammer: I'm the Managing Director Germany at [Xebia](https://xebia.com/)
+- :hammer: I'm the Head of GitHub, DACH at @eficode
 - :notebook: I'm the author of the book [Accelerate DevOps with GitHub](https://www.amazon.com/Accelerate-DevOps-GitHub-software-performance-ebook/dp/B0B4DW7NSL)
 - :notebook: I'm the author of the book [GitHub Actions in Action](https://www.manning.com/books/github-actions-in-action) (together with [@rajbos](https://github.com/rajbos) and [@vriesmarcel](https://github.com/vriesmarcel))
 - :notebook: I'm the author of the book [GitHub Actions Cookbook] (https://www.amazon.com/GitHub-Actions-Cookbook-streamlining-development-ebook/dp/B0CW1BP5SK)
